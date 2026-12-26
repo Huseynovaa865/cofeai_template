@@ -4,8 +4,9 @@
     padding: 0;
 }
 body{
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #2b1d14;
+    background-color: #fbf6ef;
 }
 img{
     max-width: 100%;
@@ -15,4 +16,38 @@ img{
     max-width: 1000px;
     margin: 0 auto;
     padding: 0 20px;
+}
+.container span{
+    font-size: 32px;
+    font-weight: bold;
+    color: #8b5a3c;
+}
+.header-inner{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #e8d9c5;
+}
+
+.navbar{
+    margin-left: auto;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar_links{
+    display: flex;
+    list-style: none;
+    gap: 12px;
+    font-weight: 500;
+    color: #2b1d14;
+}
+.navbar_links a{
+    color: #2b1d14;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.navbar_links a:hover{
+    color:#8b5a3c ;
 }
