@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style_yedek.css" />
+    <title>CofeAi | Qəhvə və desert</title>
+  </head>
+  <body>
+    <header class="site_header">
+      <div class="container header-inner">
+        <a href="#" class="logo">
+          <img src="assets/logo.png" alt="CofeAi loqosu" width="80" />
+          <span>CofeAi.</span>
+        </a>
+        <nav class="navbar">
+          <ul class="navbar_links">
+            <li><a href="#">Ana səhifə</a></li>
+            <li><a href="#menu">Menyu</a></li>
+            <li><a href="#about">Haqqımızda</a></li>
+            <li><a href="#reserve">Rezervasiya</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero">
+        <h1 class="main_text">Ən keyfiyyətli qəhvə, ən rahat məkan.</h1>
+        <p class="description_text">
+          Təzə qovrulmuş Braziliya qəhvələri, signature lattelər, Matcha Bar və
+          hər gün təzə hazırlanan desertlərlə gününüzə dad qatın.
+        </p>
+        <a href="#reserve" class="btn">Rezervasiya et</a>
+      </section>
+
+      <section id="menu">
+        <h2 class="menu_text">Menyu</h2>
+        <div class="menu_cards">
+          <div class="card">
+            <img src="assets/espresso.jpeg" alt="Bir fincan espresso" />
+            <div class="card_info">
+              <p class="card_title">Espresso</p>
+              <p class="card_desc">Qüvvətli və qatı, tək porsiya</p>
+              <span class="card_price">3 ₼</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/latte.jpeg" alt="Süd köpüklü latte" />
+            <div class="card_info">
+              <p class="card_title">Latte</p>
+              <p class="card_desc">Yumşaq süd köpüyü ilə</p>
+              <span class="card_price">5 ₼</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/cappuccino.jpeg" alt="Cappuccino fincanı" />
+            <div class="card_info">
+              <p class="card_title">Cappuccino</p>
+              <p class="card_desc">Espresso, süd və qalın köpük</p>
+              <span class="card_price">5 ₼</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/blacktea.jpeg" alt="Armudu stəkanda çay" />
+            <div class="card_info">
+              <p class="card_title">Çay</p>
+              <p class="card_desc">Armudu stəkanda qara çay</p>
+              <span class="card_price">3 ₼</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/cheesecake.jpeg" alt="Sadə cheesecake dilimi" />
+            <div class="card_info">
+              <p class="card_title">Cheesecake</p>
+              <p class="card_desc">Çiyələk sousu ilə, hər gün təzə</p>
+              <span class="card_price">7 ₼</span>
+            </div>
+          </div>
+          <div class="card">
+            <img src="assets/croissant.jpeg" alt="Təzə bişmiş croissant" />
+            <div class="card_info">
+              <p class="card_title">Croissant</p>
+              <p class="card_desc">Kərə yağlı, təzə bişmiş</p>
+              <span class="card_price">4 ₼</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2 class="about_text">Haqqımızda</h2>
+        <div class="about_content">
+          <p class="about_description">
+            CofeAi. sadəcə qəhvə içilən yer deyil — şəhərin səs-küyündən
+            uzaqlaşıb nəfəs ala biləcəyiniz rahat bir məkandır. Hər gün səhər
+            07:00-dan gecə 23:00-dək təzə qovrulmuş Braziliya qəhvə dənələri,
+            xüsusi signature içkilər, Matcha Bar və hər zövqə uyğun desertlərlə
+            sizi qarşılayırıq. İstər dostlarınızla səmimi söhbət, istərsə də
+            laptopunuzla sakit bir iş saatı üçün qapılarımız hər zaman açıqdır.
+          </p>
+          <img src="assets/interyer.jpeg" alt="Kafenin rahat daxili görünüşü" />
+        </div>
+      </section>
+
+      <section id="reserve">
+        <h2 class="reserve_text">Rezervasiya</h2>
+        <form>
+          <label for="name">Ad</label>
+          <input type="text" id="name" name="name" placeholder="Adınız" required />
+
+          <label for="tel">Telefon</label>
+          <input
+            type="tel"
+            id="tel"
+            name="tel"
+            placeholder="050 000 00 00"
+            required
+          />
+
+          <label for="date">Tarix</label>
+          <input type="date" id="date" name="date" required />
+
+          <label for="people">Nəfər sayı</label>
+          <select name="people" id="people" required>
+            <option value="">Seçin</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+
+          <button type="submit" class="btn reserve_btn">Göndər</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="working_clock">
+        <h3>İş saatları</h3>
+        <p>Hər gün 07:00 - 23:00</p>
+      </div>
+      <div class="contact_text">
+        <h3>Əlaqə</h3>
+        <address>
+          <p>Bakı, Nizami küç. 10</p>
+          <p><a href="tel:+994500000000">+994 50 000 00 00</a></p>
+          <p><a href="mailto:salam@cofeai.example">salam@cofeai.example</a></p>
+        </address>
+      </div>
+      <p class="copyright">© 2026 CofeAi.</p>
+    </footer>
+  </body>
+</html>
